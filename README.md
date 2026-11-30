@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usre-nameis-vamsi/usre-nameis-vamsi/main/assets/github-cactus-banner.jpg" alt="Grow through what you go through" width="100%" />
+</p>
+
+---
+
 <div align="center">
 
 # Hi, I'm Vamsi Mohan Krishna Chanumolu 👋
