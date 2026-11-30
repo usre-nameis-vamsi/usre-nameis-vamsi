@@ -135,12 +135,79 @@ A website presenting my profile, skills, projects, and certifications.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=usre-nameis-vamsi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=usre-nameis-vamsi&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=usre-nameis-vamsi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=usre-nameis-vamsi&theme=github_dark" alt="GitHub contribution overview" width="96%" />
 
 </div>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=usre-nameis-vamsi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&rank_icon=github" alt="GitHub account statistics" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=usre-nameis-vamsi&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=F0883E&currStreakLabel=C9D1D9" alt="GitHub contribution streak" width="100%" />
+    </td>
+  </tr>
+</table>
+
+## 🧩 Languages & Technologies Across My Projects
+
+> These are the languages and technologies documented in my selected project repositories. This is a project-based stack overview, not an automatic percentage ranking of public repository file sizes.
+
+### Programming Languages
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</div>
+
+### Frameworks & Application Development
+
+<div align="center">
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-4479A1?style=flat-square&logo=java&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+
+</div>
+
+### Databases, Cloud & Developer Tools
+
+<div align="center">
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+
+</div>
+
+### Project-to-Stack Snapshot
+
+| Project | Technologies documented |
+|---|---|
+| **CareerIQ** | Java 21, Spring Boot, Angular, TypeScript, PostgreSQL, Gemini API |
+| **AI Phishing Detection** | Next.js, React, TypeScript, Machine Learning and NLP concepts |
+| **GitHub Profile Explorer** | Java 21, JavaFX, Gson, Java HTTP Client |
+| **NER Assignment** | Python, Jupyter Notebook, Pandas, NumPy, Groq / Llama 3 |
+| **Android OTP Auth** | Kotlin, Jetpack Compose, ViewModel, Coroutines |
+| **Airline Reservation System** | React, Redux, Node.js, Express.js, MongoDB |
+| **Hotel Booking & Portfolio** | Next.js, React, TypeScript, Tailwind CSS |
 
 ---
 
