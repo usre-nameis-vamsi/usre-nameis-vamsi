@@ -154,6 +154,22 @@ A website presenting my profile, skills, projects, and certifications.
 
 > These are the languages and technologies documented in my selected project repositories. This is a project-based stack overview, not an automatic percentage ranking of public repository file sizes.
 
+### Language usage across selected projects
+
+The pie chart counts the number of selected project repositories whose README or configuration documents each language. A full-stack repository can appear in more than one category, so these are **project-coverage counts**, not percentages of total source-code lines.
+
+```mermaid
+pie showData
+    title Languages documented across selected projects
+    "TypeScript — 5 projects" : 5
+    "Java — 2 projects" : 2
+    "JavaScript — 1 project" : 1
+    "Python — 1 project" : 1
+    "Kotlin — 1 project" : 1
+    "SQL — 1 project" : 1
+```
+
+
 ### Programming Languages
 
 <div align="center">
